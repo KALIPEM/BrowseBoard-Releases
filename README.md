@@ -4,7 +4,7 @@ This repository hosts BrowseBoard desktop installers and automatic-update metada
 
 ## Latest release
 
-[Download BrowseBoard 1.0.8](https://github.com/KALIPEM/BrowseBoard-Releases/releases/tag/v1.0.8). Windows installer, portable build, update metadata and SHA-256 checksums are included.
+[Download BrowseBoard 1.0.9](https://github.com/KALIPEM/BrowseBoard-Releases/releases/tag/v1.0.9). Windows installer, portable build, update metadata and SHA-256 checksums are included.
 
 Auto-update-enabled BrowseBoard 1.0.7 installations can check Settings > About BrowseBoard. Older versions require one manual installer update. Portable builds do not auto-update.
 
