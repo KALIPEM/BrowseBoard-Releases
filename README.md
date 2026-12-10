@@ -1,11 +1,13 @@
 # BrowseBoard releases
 
-This repository hosts BrowseBoard desktop installers and automatic-update metadata. Application source is maintained separately in a private repository.
+This repository hosts desktop packages and automatic-update metadata. Application source remains in a separate private repository.
 
 ## Latest release
 
-[Download BrowseBoard 1.0.10](https://github.com/KALIPEM/BrowseBoard-Releases/releases/tag/v1.0.10). Windows installer, portable build, update metadata and SHA-256 checksums are included.
+[Download BrowseBoard 1.0.11](https://github.com/KALIPEM/BrowseBoard-Releases/releases/tag/v1.0.11): Windows x64 installer and portable app, macOS Apple Silicon and Intel DMG/ZIP packages, and Linux x64 archive. SHA-256 checksums are included.
 
-Auto-update-enabled BrowseBoard 1.0.7 installations can check Settings > About BrowseBoard. Older versions require one manual installer update. Portable builds do not auto-update.
+Installed Windows copies support automatic updates. Version 1.0.11 verifies BrowseBoard’s Ed25519 update signatures before installation. Mac, Linux and portable copies update manually.
 
-These are unsigned beta builds.
+Windows binaries are not Authenticode signed. Mac packages are ad-hoc signed, not Developer ID signed or notarized. Update signatures are separate from OS publisher signing.
+
+[Changelog](https://browseboard.netlify.app/changelog/)
